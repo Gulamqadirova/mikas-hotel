@@ -1,0 +1,2 @@
+-- Yakuniy db/init.sql bularning hammasini allaqachon o'z ichiga oladi; skript P09 holatidagi bazani ko'chirish uchun.
+-- Bo'sh (docker compose down -v) bazada 1- va 7-qadam "already exists" deydi: bu kutilgan.

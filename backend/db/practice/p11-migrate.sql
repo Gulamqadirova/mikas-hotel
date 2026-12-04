@@ -1,0 +1,1 @@
+-- Yakuniy db/init.sql da bor; IF NOT EXISTS tufayli qayta ishga tushirish xavfsiz.

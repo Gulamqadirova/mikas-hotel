@@ -1,0 +1,16 @@
+name: hotel_booking
+description: ASDA kursi yagona loyihasi - mehmonxona bron qilish ilovasi (Dart/Flutter).
+publish_to: none
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  crypto: ^3.0.3
+  postgres: ^3.4.0
+  redis: ^4.0.0
+  shelf: ^1.4.2
+  shelf_router: ^1.1.4
+
+dev_dependencies:
+  test: ^1.24.0
